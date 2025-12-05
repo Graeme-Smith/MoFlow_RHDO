@@ -1,0 +1,48 @@
+{
+  "description": "Example noise profile for NIPD mixture simulation",
+  "assay": "default",
+  "mean_depth": 150,
+  "noise_level": 0.01,
+  "depth_distribution": "poisson",
+  "error_rate": 0.001,
+  "allele_bias": {
+    "factor": 1.0,
+    "description": "Multiplicative factor for alternate allele fraction (1.0 = no bias)"
+  },
+  "assays": {
+    "illumina_targeted": {
+      "mean_depth": 200,
+      "noise_level": 0.008,
+      "depth_distribution": "poisson",
+      "error_rate": 0.0005,
+      "allele_bias": {
+        "factor": 1.0
+      }
+    },
+    "amplicon_panel": {
+      "mean_depth": 1000,
+      "noise_level": 0.015,
+      "depth_distribution": "negative_binomial",
+      "error_rate": 0.001,
+      "allele_bias": {
+        "factor": 0.95,
+        "description": "Slight bias against alternate alleles"
+      }
+    }
+  },
+  "genes": {
+    "CFTR": {
+      "mean_depth": 180,
+      "noise_level": 0.012,
+      "error_rate": 0.0015,
+      "description": "CFTR-specific parameters (GC-rich region may have higher noise)"
+    },
+    "SMN1": {
+      "mean_depth": 200,
+      "noise_level": 0.02,
+      "error_rate": 0.002,
+      "description": "SMN1-specific parameters (complex region with copy number variation)"
+    }
+  }
+}
+

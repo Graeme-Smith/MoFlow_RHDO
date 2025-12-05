@@ -1,0 +1,28 @@
+{
+  // ---- Python env & testing ----
+  "python.defaultInterpreterPath": ".venv/bin/python",
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": ["-q"],
+  "python.testing.cwd": "${workspaceFolder}",
+  "python.terminal.activateEnvironment": true,
+
+  // ---- Editor ergonomics ----
+  "editor.fontSize": 16,
+  "terminal.integrated.fontSize": 14,
+  "editor.wordWrap": "on",
+  "editor.rulers": [120],
+  "editor.renderWhitespace": "selection",
+  "files.trimTrailingWhitespace": true,
+  "python.analysis.autoImportCompletions": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll": "explicit"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff"
+  },
+  "ruff.enable": true,
+  "ruff.lint.enable": true,
+}
